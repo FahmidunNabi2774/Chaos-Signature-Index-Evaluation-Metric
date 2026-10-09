@@ -1,0 +1,12 @@
+numpy
+scipy
+pandas
+numba
+soundfile
+pesq
+pystoi
+remotezip
+requests
+openpyxl
+jinja2
+nolds
