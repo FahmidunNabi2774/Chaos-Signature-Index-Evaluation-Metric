@@ -22,3 +22,4 @@ Files
 - `baselines.py` — PESQ, STOI, ESTOI, SI-SDR
 - `audio_io.py` — loading, noise mixing, codec/bandwidth degradations
 - `pipeline.py` — evaluates one utterance under every condition
+- `BWE_CSI_Scoring_Colab.ipynb` — scores the bandwidth extension outputs from Google Drive (results in `Results/BWE`)
